@@ -18,8 +18,8 @@ function App() {
       </div>
       <h1>Vite + React</h1>
       <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          the current is {count}
+        <button onClick={() => setCount((count) => count + 10)}>
+          the current is {count} this is vinay code
         </button>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
